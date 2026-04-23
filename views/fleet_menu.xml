@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_fleet_fuel_root" name="Fuel Management" parent="fleet.menu_root" sequence="50"/>
+
+    <menuitem id="menu_fuel_log" name="Fuel Logs" parent="menu_fleet_fuel_root" action="action_fuel_log" sequence="10"/>
+    <menuitem id="menu_fuel_station" name="Fuel Stations" parent="menu_fleet_fuel_root" action="action_fuel_station" sequence="20"/>
+</odoo>

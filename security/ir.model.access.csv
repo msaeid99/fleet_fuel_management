@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_fuel_log_user,fuel.log.user,model_fuel_log,group_fleet_fuel_user,1,1,1,1
+access_fuel_station_user,fuel.station.user,model_fuel_station,group_fleet_fuel_user,1,1,1,1
